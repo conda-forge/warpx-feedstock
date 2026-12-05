@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: warpx
-  version: "26.11"
-  build: 1
+  version: "26.12"
+  build: 0
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/BLAST-WarpX/warpx/archive/${{ version }}.tar.gz
-  sha256: 32a40e81fdeb189cc7dfb7d1278a0974d31880b8a1d0a4dbe216e790147f32fd
+  sha256: 120e177021f936768a872c7bec670b87e27fc8ca7d424e4a06955731f4877782
 
 build:
   skip:
